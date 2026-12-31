@@ -31,11 +31,11 @@ Additional MT5 market-structure, volatility, liquidity, and orderflow tools are 
 
 Full technical benchmarks, profiling breakdowns, and cross-platform architecture notes are published at **[xingducai.github.io/articles/](https://xingducai.github.io/articles/)**:
 
-* **MT5 Workspace & Rendering:** *How to Make MT5 Look Like TradingView Without Lag (All-in-One 60 FPS ARGB Canvas)*
+* **MT5 Workspace & Rendering:** [*How to Make MT5 Look Like TradingView Without Lag (All-in-One 60 FPS ARGB Canvas)*](https://xingducai.github.io/articles/mt5-tradingview-style-60fps-canvas.html)
 * **cTrader 5.x Performance:** [*cTrader 5.x Plugin Performance Deep Dive: Cutting `algohost` Mount Time from 196s to 0.35s*](https://xingducai.github.io/articles/ctrader-5-algohost-ipc-performance-196s-to-035s.html)
-* **cTrader Sandbox Storage:** *cTrader `AccessRights.None` LocalStorage Pitfalls: Fixing `LocalStorageException` & Silent Config Loss*
-* **Cross-Platform State:** *Account-Isolated Config & 3-Tier Anti-Blank Recovery Across MT5, NinjaTrader 8, and cTrader*
-* **Unified Quant Engine:** *Inside XQuant's Unified Quant Architecture: 400+ Indicator Registry, Direct2D/Framed Rendering, TrueRisk & 1m MFE/MAE Audit*
+* **cTrader Sandbox Storage:** [*cTrader `AccessRights.None` LocalStorage Pitfalls: Fixing `LocalStorageException` & Silent Config Loss*](https://xingducai.github.io/articles/ctrader-accessrights-none-localstorage-persistence-pitfalls.html)
+* **Cross-Platform State:** [*Account-Isolated Config & 3-Tier Anti-Blank Recovery Across MT5, NinjaTrader 8, and cTrader*](https://xingducai.github.io/articles/multi-platform-account-config-isolation-3-tier-recovery.html)
+* **Unified Quant Engine:** [*Inside XQuant's Unified Quant Architecture: 400+ Indicator Registry, Direct2D/Framed Rendering, TrueRisk & 1m MFE/MAE Audit*](https://xingducai.github.io/articles/xquant-unified-quant-architecture-ta-hub-truerisk-mfe-mae.html)
 
 ---
 
